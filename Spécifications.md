@@ -2,5 +2,5 @@
 
 ## Wireframe
 
-![Main page](https://github.com/HE-Arc/purrse.wiki.git/images/mainpage.png)
+![Main page](https://github.com/HE-Arc/purrse/main/images/mainpage.png)
 
