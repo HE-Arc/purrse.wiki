@@ -2,4 +2,4 @@
 
 ## Wireframe
 
-![Main page](images/mainpage.jpg)
+![Main page](images/mainpage.png)
