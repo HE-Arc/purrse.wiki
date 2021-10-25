@@ -35,7 +35,7 @@ Le projet Purrse est une application web pour desktop et mobile qui permet de vi
 - MySQL
 
 # Références
-Le site web s'inspire de l'application (Tricount)[https://www.tricount.com/fr/]
+Le site web s'inspire de l'application [Tricount](https://www.tricount.com/fr/)
 
 # Délais
 TODO
