@@ -18,7 +18,7 @@ Le projet Purrse est une application web pour desktop et mobile qui permet de vi
   - Suppression d'un espace
   - Ajout d'utilisateur via un lien d'invitation
   - Ajouter une dépense
-  - Séparation du montant $ payer entre les utilisateur sélectionné
+  - Séparation du montant à payer entre les utilisateur sélectionné
 - Liste d'espaces
   - Création d'une liste
   - Suppression d'une liste
