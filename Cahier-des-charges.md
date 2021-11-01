@@ -8,6 +8,7 @@ Le groupe a décidé de créer une application de gestion de paiement et de budg
 Le projet Purrse est une application web pour desktop et mobile qui permet de visualiser des dépenses effectuées ou à effectuer. Des listes peuvent être créées pour regrouper factures, paiements et autre dépenses liés à un projet, collocation, vacances ou une soirée. Dans ces listes, l'utilisateur va pouvoir créer un espace, c'est-à-dire une sous-couche à la thématique de la liste. Par exemple, cette thématique peut représenter une tâche comme l'achat de nourriture dans une collocation. Chaque liste peut être rejoint par d'autres utilisateurs. On peut aussi distribuer une dépense effectuée par un utilisateur à toutes les autres personnes qu'il sélectionne.
 
 # Objectifs
+Ci-dessous sont listés les multiples objectifs primaires et secondaires du projet.
 
 ## Primaires
 - Authentification
@@ -17,18 +18,23 @@ Le projet Purrse est une application web pour desktop et mobile qui permet de vi
   - Création d'un espace
   - Edition de l'espace
   - Suppression d'un espace
-  - Ajout d'utilisateur via un lien d'invitation
   - Ajouter une dépense
   - Séparation du montant à payer entre les utilisateur sélectionné
 - Liste d'espaces
   - Création d'une liste
   - Suppression d'une liste
+  - Partage de la liste via un lien
+- Design de l'application
+  - CSS et style
+  - Responsive
+  - Ajouter de l'interactivité et du dynamisme via js et vue.js
 
 ## Secondaires
 - Groupes dans les espaces
   - Création
   - Suppression
-- Paiement via Paypal //???????
+- Déplacement des espaces au sein des listes
+- Déplacement des listes dans la page
 
 # Technologies utilisées
 - Laravel
