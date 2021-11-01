@@ -11,9 +11,14 @@ Le projet Purrse est une application web pour desktop et mobile qui permet de vi
 Ci-dessous sont listés les multiples objectifs primaires et secondaires du projet.
 
 ## Primaires
+- Création d'une page d'information (page principale)
 - Authentification
   - Création de compte
   - Connexion des utilisateurs
+- Création de page d'affichage (contenant les listes et espaces)
+- Création de la page (pop-up modale ?) de création de liste
+- Création de la page d'ajout d'espace
+- Création de la page de gestion d'espace
 - Espace
   - Création d'un espace
   - Edition de l'espace
