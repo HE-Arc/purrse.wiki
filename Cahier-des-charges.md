@@ -1,10 +1,11 @@
 # Introduction
 
-Dans le cadre du cours Web app, les étudiants doivent réaliser un projet web en utilisant Laravel.
+Dans le cadre du cours de développement web, les étudiants doivent réaliser une application web sous forme de projet tout en utilisant le Framework Laravel ainsi que Vue.js.
+Le groupe a décidé de créer une application de gestion de paiement et de budget.
 
 # Description du projet
 
-Le projet Purrse est une application web pour desktop et mobile qui permet de visualiser des dépenses effectuées ou à effectuer. Des espaces peuvent être créer pour regrouper factures, paiement et autre dépenses liés à un projet, collocation et vacances ou une soirée. Ces espaces peuvent êtres eux aussi regroupé dans une liste. Chaque espace peut être rejoint par d'autres utilisateur. On peut aussi distribué une dépenses effectuée par un utilisateur à toutes les autres personnes qu'il sélectionne.
+Le projet Purrse est une application web pour desktop et mobile qui permet de visualiser des dépenses effectuées ou à effectuer. Des listes peuvent être créées pour regrouper factures, paiements et autre dépenses liés à un projet, collocation, vacances ou une soirée. Dans ces listes, l'utilisateur va pouvoir créer un espace, c'est-à-dire une sous-couche à la thématique de la liste. Par exemple, cette thématique peut représenter une tâche comme l'achat de nourriture dans une collocation. Chaque liste peut être rejoint par d'autres utilisateurs. On peut aussi distribuer une dépense effectuée par un utilisateur à toutes les autres personnes qu'il sélectionne.
 
 # Objectifs
 
