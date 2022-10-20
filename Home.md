@@ -1,5 +1,5 @@
 # Table des matières
-- [Cahier des charges](https://github.com/HE-Arc/purrse/wiki/Cahier-des-charges)
+- [Cahier des charges](https://github.com/HE-Arc/purrse/wiki/1-Cahier-des-charges)
 - [Spécifications](https://github.com/HE-Arc/purrse/wiki/2-Sp%C3%A9cifications)
 
 # Crédits
