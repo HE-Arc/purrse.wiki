@@ -2,6 +2,7 @@
 - [Cahier des charges](https://github.com/HE-Arc/purrse/wiki/1-Cahier-des-charges)
 - [Spécifications](https://github.com/HE-Arc/purrse/wiki/2-Sp%C3%A9cifications)
 - [Points chauds](https://github.com/HE-Arc/purrse/wiki/3-Points-chauds)
+- [Conception](https://github.com/HE-Arc/purrse/wiki/4-Conception)
 
 # Crédits
 Membres du groupe :
