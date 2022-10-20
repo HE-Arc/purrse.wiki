@@ -1,6 +1,6 @@
 # Table des matières
 - [Cahier des charges](https://github.com/HE-Arc/purrse/wiki/Cahier-des-charges)
-- [Spécifications](https://github.com/HE-Arc/purrse/wiki/Sp%C3%A9cifications)
+- [Spécifications](https://github.com/HE-Arc/purrse/wiki/2-Sp%C3%A9cifications)
 
 # Crédits
 Membres du groupe :
